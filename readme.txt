@@ -4,7 +4,7 @@ Donate link: http://www.ramoonus.nl/donate/
 Tags: jquery, update, jquery ui, javascript, jq
 Requires at least: 3.0
 Tested up to: 3.5
-Stable tag: 1.9.0
+Stable tag: 2.0.0
 
 This plugin updates jQuery to the latest stable version on your website.
 
@@ -21,6 +21,9 @@ For more about jQuery information visit [jquery.com](http://jquery.com)
 None at this moment.
 
 == Upgrade Notice == 
+= 1.9.1 = 
+* Updated jQuery to 1.9.1
+
 = 1.8.0 = 
 * Updated jQuery to 1.8.0
 
@@ -31,6 +34,12 @@ None at this moment.
 Not relevant.
 
 == Changelog ==
+= 2.0.0 = 
+* Updated jQuery to 2.0.0 [releasenotes](http://blog.jquery.com/2013/04/18/jquery-2-0-released/) 
+
+= 1.9.1 = 
+* Updated jQuery to 1.9.1 [releasenotes](http://blog.jquery.com/2013/02/04/jquery-1-9-1-released/) 
+
 = 1.9.0 = 
 * Updated jQuery to 1.9.0
 
@@ -42,6 +51,9 @@ Not relevant.
 * Updated jQuery to 1.8.2
 * Fixed a bug in the Dashboard
 * Minor code improvement
+
+= 1.8.1 = 
+* Updated jQuery to 1.8.1
 
 = 1.8.0 = 
 * Updated jQuery to 1.8.0  [releasenotes](http://blog.jquery.com/2012/08/09/jquery-1-8-released/) 
